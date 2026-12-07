@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Структура — Салон красоты в Ижевске</title>
+    <meta name="description" content="Салон красоты «Структура» в Ижевске: Парикмахерская, стрижки, окрашивание. улица имени 50-летия ВЛКСМ, 4. ★ 5,0 на Яндекс.Картах — 163 оценки. Пн–Вс 09:00–21:00.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Структура — Салон красоты в Ижевске">
+    <meta property="og:description" content="Салон красоты «Структура» в Ижевске: Парикмахерская, стрижки, окрашивание. улица имени 50-летия ВЛКСМ, 4. ★ 5,0 на Яндекс.Картах — 163 оценки. Пн–Вс 09:00–21:00.">
+    <meta property="og:image" content="assets/img/struktura-1.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="theme-color" content="#0e9f8a">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' fill='%230e9f8a'%3E%3Cpath d='M16 3l8 9v8l-4 4-4-4v-8l8-9z'/%3E%3C/svg%3E">
+</head>
+<body>
+    <header class="header">
+        <div class="container header__wrapper">
+            <a href="#hero" class="header__logo">Структура</a>
+
+            <nav class="nav">
+                <ul class="nav__list"><li><a href="#services" class="nav__link">Наши услуги</a></li><li><a href="#gallery" class="nav__link">Галерея</a></li><li><a href="#reviews" class="nav__link">Отзывы</a></li><li><a href="#contacts" class="nav__link">Контакты</a></li>
+                </ul>
+                <div class="nav__contacts">
+                    <a href="tel:+79127551505" class="nav__phone">+7 (912) 755-15-05</a>
+                    <button class="theme-toggle" id="themeToggle" aria-label="Переключить тему">
+                        <svg class="theme-toggle__icon sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+                        <svg class="theme-toggle__icon moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                    </button>
+                    <button class="nav__burger" id="navBurger" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobileMenu">
+                        <span></span><span></span><span></span>
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Мобильное меню вынесено из шапки, чтобы fixed работал от окна -->
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+        <ul class="mobile-menu__list"><li><a href="#services" class="mobile-menu__link">Наши услуги</a></li><li><a href="#gallery" class="mobile-menu__link">Галерея</a></li><li><a href="#reviews" class="mobile-menu__link">Отзывы</a></li><li><a href="#contacts" class="mobile-menu__link">Контакты</a></li>
+        </ul>
+        <a href="tel:+79127551505" class="mobile-menu__phone">+7 (912) 755-15-05</a>
+    </div>
+
+    <section class="hero" id="hero">
+        <div class="hero__overlay"></div>
+        <div class="container hero__wrapper">
+            <div class="hero__content">
+                <span class="hero__badge">★ 5,0 на Яндекс.Картах · 163 оценки</span>
+                <h1 class="hero__title">Салон красоты <br><span class="hero__title-accent">Структура</span></h1>
+                <p class="hero__subtitle">Парикмахерская, стрижки, окрашивание. Пн–Вс 09:00–21:00.</p>
+                <div class="hero__cta">
+                    <a href="#contacts" class="btn btn--primary">Записаться</a>
+                    <a href="tel:+79127551505" class="btn btn--outline">Позвонить: +7 (912) 755-15-05</a>
+                </div>
+                <div class="hero__stats"><div class="stat"><span class="stat__number">Пн–Вс 09:00–21:00</span><span class="stat__label">Режим работы</span></div><div class="stat"><span class="stat__number">улица имени 50-летия ВЛКСМ, 4</span><span class="stat__label">Ижевск</span></div><div class="stat"><span class="stat__number">★ 5,0</span><span class="stat__label">163 оценки</span></div></div>
+            </div>
+            <div class="hero__image">
+                <img src="assets/img/struktura-1.jpg" alt="Структура — салон красоты в Ижевске" class="hero__img">
+            </div>
+        </div>
+    </section>
+
+    <section class="advantages" id="advantages">
+        <div class="container">
+            <h2 class="section__title">Почему к нам обращаются</h2>
+            <div class="advantages__grid">
+                <div class="advantage-card">
+                    <div class="advantage-card__icon"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.7 5.6 6.3.9-4.5 4.4 1.1 6.1-5.6-3-5.6 3 1.1-6.1L3 9.5l6.3-.9L12 3z"/></svg></div>
+                    <h3 class="advantage-card__title">Репутация</h3>
+                    <p class="advantage-card__text">★ 5,0 на Яндекс.Картах, 163 оценки.</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-card__icon"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+                    <h3 class="advantage-card__title">Удобный график</h3>
+                    <p class="advantage-card__text">Пн–Вс 09:00–21:00.</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-card__icon"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6-5.5-6-10a6 6 0 1 1 12 0c0 4.5-6 10-6 10z"/><circle cx="12" cy="11" r="2.5"/></svg></div>
+                    <h3 class="advantage-card__title">Удобное расположение</h3>
+                    <p class="advantage-card__text">Ижевск, улица имени 50-летия ВЛКСМ, 4.</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-card__icon"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2 5.5L19.5 10 14 12l-2 5.5L10 12 4.5 10 10 8.5 12 3z"/><path d="M19 17l.8 2.2L22 20l-2.2.8L19 23l-.8-2.2L16 20l2.2-.8L19 17z"/></svg></div>
+                    <h3 class="advantage-card__title">Услуги рядом</h3>
+                    <p class="advantage-card__text">Салон красоты, парикмахерская, стрижки.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="services" id="services">
+        <div class="container">
+            <h2 class="section__title">Наши услуги</h2>
+            <div class="services__grid">
+                <div class="service-card">
+                    <h3 class="service-card__title">Салон красоты</h3>
+                    <p class="service-card__text">Стрижки, окрашивание и уход.</p>
+                </div>
+                <div class="service-card">
+                    <h3 class="service-card__title">Парикмахерская</h3>
+                    <p class="service-card__text">Стрижки и укладка.</p>
+                </div>
+                <div class="service-card">
+                    <h3 class="service-card__title">Стрижки</h3>
+                    <p class="service-card__text">Женские и мужские стрижки.</p>
+                </div>
+                <div class="service-card">
+                    <h3 class="service-card__title">Окрашивание</h3>
+                    <p class="service-card__text">Окрашивание и уход за волосами.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <h2 class="section__title">Галерея</h2>
+            <div class="gallery__grid">
+                <div class="gallery-item">
+                    <img src="assets/img/struktura-1.jpg" alt="Салон красоты Структура, Ижевск, фото" class="gallery__img" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/img/struktura-2.jpg" alt="Салон красоты Структура, Ижевск, фото 2" class="gallery__img" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/img/struktura-3.jpg" alt="Салон красоты Структура, Ижевск, фото 3" class="gallery__img" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/img/struktura-4.jpg" alt="Салон красоты Структура, Ижевск, фото 4" class="gallery__img" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/img/struktura-5.jpg" alt="Салон красоты Структура, Ижевск, фото 5" class="gallery__img" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="reviews" id="reviews">
+        <div class="container">
+            <div class="reviews__header">
+                <div class="reviews__rating">
+                    <span class="reviews__stars">★★★★★</span>
+                    <span class="reviews__count">5,0 — Яндекс.Карты · 163 оценки</span>
+                </div>
+                <a href="https://yandex.ru/maps/org/210466573024/" target="_blank" rel="noopener" class="btn btn--outline reviews__all">Все отзывы на Яндексе →</a>
+            </div>
+            <div class="reviews__grid">
+                <article class="review-card">
+                    <div class="review-card__header">
+                        <span class="review-card__author">Александра Романова</span>
+                        <span class="review-card__date">31 октября 2026</span>
+                    </div>
+                    <p class="review-card__text">«Александра Соболь - отличный мастер! Сделала короткую стрижку, результат супер. Саша услышала мои пожелания и дала классные советы по укладке — теперь трачу на неё дома всего 10 минут. Результатом довольна на 100%, смело рекомендую!».</p>
+                </article>
+                <article class="review-card">
+                    <div class="review-card__header">
+                        <span class="review-card__author">Софья Ф.</span>
+                        <span class="review-card__date">20 июня 2025</span>
+                    </div>
+                    <p class="review-card__text">«Была на сложном окрашивание в технике аиртач у мастера Софья, все выполнено на высшем уровне, ни в одном салоне меня так хорошо не красили, не думала что из желтых волос получится оттенок детского блонда, я в восторге! Очень высокий сервис и опытные специалисты, нашла свою любимую студию по уходу за волосами и блондом 🫶🏻».</p>
+                </article>
+                <article class="review-card">
+                    <div class="review-card__header">
+                        <span class="review-card__author">Настя Князева</span>
+                        <span class="review-card__date">15 июня 2026</span>
+                    </div>
+                    <p class="review-card__text">«Очень понравилось у вас . Приятный персонал . Качественно выполненные услуги ( кератиновое выпрямление , оформление бровей ) Светлая студия , хорошие мастера ! Рада , что вы рядом и к вам всегда можно попасть )».</p>
+                </article>
+                <article class="review-card">
+                    <div class="review-card__header">
+                        <span class="review-card__author">Елена С.</span>
+                        <span class="review-card__date">26 ноября 2025</span>
+                    </div>
+                    <p class="review-card__text">«Была в салоне у мастера Ольги на окрашивании и стрижке.  Ольга отлично справилась с окрашиванием и стрижкой — результат аккуратный, стильный и полностью совпал с ожиданиями  Очень довольна работой Ольги: чистый цвет, удобная форма стрижки и приятный сервис  Окрашивание и стрижка у Ольги получились идеально — профессионально и красиво  Ольга — мастер своего дела. Волосы после окрашивания и стрижки выглядят прекрасно».</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="faq" id="faq">
+        <div class="container">
+            <h2 class="section__title">Частые вопросы</h2>
+            <div class="faq__grid">
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        Как записаться?
+                        <span class="faq-question__toggle">+</span>
+                    </button>
+                    <div class="faq-answer" hidden>
+                        <p>Позвоните по телефону +7 (912) 755-15-05 или напишите в ВКонтакте — подскажем свободное время.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        Где вы находитесь?
+                        <span class="faq-question__toggle">+</span>
+                    </button>
+                    <div class="faq-answer" hidden>
+                        <p>Ижевск, улица имени 50-летия ВЛКСМ, 4.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        В какие часы вы работаете?
+                        <span class="faq-question__toggle">+</span>
+                    </button>
+                    <div class="faq-answer" hidden>
+                        <p>Пн–Вс 09:00–21:00.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        Сколько стоят услуги?
+                        <span class="faq-question__toggle">+</span>
+                    </button>
+                    <div class="faq-answer" hidden>
+                        <p>Стоимость зависит от услуги — уточняйте по телефону +7 (912) 755-15-05.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contacts" id="contacts">
+        <div class="container contacts__wrapper">
+            <div class="contacts__info">
+                <h2 class="section__title">Контакты</h2>
+                <div class="contact-card"><span class="contact-card__label">Адрес</span><a href="https://yandex.ru/maps/org/210466573024/" target="_blank" rel="noopener" class="contact-card__value">Ижевск, улица имени 50-летия ВЛКСМ, 4</a></div><div class="contact-card"><span class="contact-card__label">Телефон</span><a href="tel:+79127551505" class="contact-card__value">+7 (912) 755-15-05</a></div><div class="contact-card"><span class="contact-card__label">ВКонтакте</span><a href="https://vk.com/structure.beauty.studio" target="_blank" rel="noopener" class="contact-card__value">vk.com/structure.beauty.studio</a></div><div class="contact-card"><span class="contact-card__label">Telegram</span><a href="https://t.me/+79127551505" target="_blank" rel="noopener" class="contact-card__value">t.me/+79127551505</a></div><div class="contact-card"><span class="contact-card__label">Режим работы</span><span class="contact-card__value">Пн–Вс 09:00–21:00</span></div>
+            </div>
+
+            <div class="contacts__form-wrap">
+                <div class="contact-form">
+                    <h3 class="contact-form__title">Оставьте заявку</h3>
+                    <form id="contactForm" action="https://formspree.io/f/VАШ_ID" method="POST" novalidate>
+                        <div class="form-group">
+                            <label class="form-label" for="fName">Имя</label>
+                            <input type="text" id="fName" name="name" class="form-input" required placeholder="Как к вам обращаться">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="fPhone">Телефон</label>
+                            <input type="tel" id="fPhone" name="phone" class="form-input" required placeholder="+7 (___) ___-__-__">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="fTime">Удобное время</label>
+                            <input type="text" id="fTime" name="time" class="form-input" placeholder="Например: завтра после 15:00">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="fMsg">Комментарий</label>
+                            <textarea id="fMsg" name="message" class="form-textarea" rows="4" placeholder="Что вас интересует"></textarea>
+                        </div>
+                        <div class="form-group form-checkbox">
+                            <input type="checkbox" name="consent" id="consent" required>
+                            <label for="consent" class="form-label">Я согласен на обработку персональных данных</label>
+                        </div>
+                        <button type="submit" class="btn btn--primary btn--full" id="formSubmit">Отправить заявку</button>
+                    </form>
+                    <div id="formSuccess" class="form-success" hidden>
+                        <div class="form-success__icon">✔</div>
+                        <h4>Заявка отправлена!</h4>
+                        <p>Мы свяжемся с вами в ближайшее время.</p>
+                        <button type="button" class="btn btn--outline" id="formReset">Новая заявка</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer__wrapper">
+            <div class="footer__brand">
+                <a href="#hero" class="footer__logo">Структура</a>
+                <p class="footer__text">Салон красоты в Ижевске, улица имени 50-летия ВЛКСМ, 4</p>
+            </div>
+            <div class="footer__contacts">
+                <a href="tel:+79127551505" class="footer__link">+7 (912) 755-15-05</a>
+                <a href="https://vk.com/structure.beauty.studio" target="_blank" rel="noopener" class="footer__link">ВКонтакте</a>
+                <a href="https://t.me/+79127551505" target="_blank" rel="noopener" class="footer__link">Telegram</a>
+                <a href="#privacy" class="footer__link">Политика конфиденциальности</a>
+            </div>
+            <div class="footer__bottom">
+                <p>© 2026 Структура. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
